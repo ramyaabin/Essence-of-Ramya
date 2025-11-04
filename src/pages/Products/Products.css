@@ -1,0 +1,28 @@
+.products-page {
+  min-height: 100vh;
+  padding-top: 2rem;
+}
+
+.products-header {
+  text-align: center;
+  padding: 3rem 1rem;
+  background: linear-gradient(135deg, #fce7f3 0%, #ffffff 100%);
+}
+
+.products-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+}
+
+.products-subtitle {
+  font-size: 1.125rem;
+  color: #6b7280;
+}
+
+@media (max-width: 768px) {
+  .products-title {
+    font-size: 2rem;
+  }
+}
